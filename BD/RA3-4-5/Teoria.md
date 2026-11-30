@@ -11,3 +11,4 @@ CLAUS {} Vol dir que es obligatori, pero aixo es per a cuan ell diu a algun enun
 
 Punts sunspensius ... vol dir repeticio, exemple: "SELECT columna [,columna] ... FROM taula"
 
+![[Pasted image 20261130121444.png]]
