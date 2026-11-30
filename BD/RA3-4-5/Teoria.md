@@ -7,4 +7,7 @@ MINUSCULES: Descriure alguna cosa que no esta reservada com per exemple el nom d
 
 CLAUDATORS [ ] Vol dir que es opcional
 
-CLAUS {} 
+CLAUS {} Vol dir que es obligatori, pero aixo es per a cuan ell diu a algun enunciat o algo pos saberu pero no se posa a una comanda
+
+Punts sunspensius ... vol dir repeticio, exemple: "SELECT columna [,columna] ... FROM taula"
+
