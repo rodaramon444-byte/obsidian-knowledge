@@ -19,3 +19,5 @@ CLAU FORANA: REFERENCES (CASCADE| SET NULL| NO ACTION) --> CASCADE: sesborra el 
 S'apliquen per a ON DELETE i ON UPDATE. si no sespesifica ninguna de les dos es posa per defecte "NO ACTION".
 
 A ORACLE ON UPDATE NO EXISTEIX. SE FA EN UN TRIGER 
+
+![[Pasted image 20261214122856.png]]
