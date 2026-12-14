@@ -14,4 +14,8 @@ Punts sunspensius ... vol dir repeticio, exemple: "SELECT columna [,columna] ...
 ![[Pasted image 20261130121444.png]]
 
 
-CLAU FORANA: REFERENCES (CASCADE| SET NULL| NO ACTION) --> 
+CLAU FORANA: REFERENCES (CASCADE| SET NULL| NO ACTION) --> CASCADE: sesborra el mag i el animal que te el mag. SET NULL: es borra el mag pero l'animal no, i agafara el valor null a la clau. NO ACTION: no fa res ,impedeix cualsevol accio.
+
+S'apliquen per a ON DELETE i ON UPDATE. si no sespesifica ninguna de les dos es posa per defecte "NO ACTION".
+
+A ORACLE ON UPDATE NO EXISTEIX. SE FA EN UN TRIGER 
