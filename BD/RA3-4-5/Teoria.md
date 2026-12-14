@@ -14,3 +14,4 @@ Punts sunspensius ... vol dir repeticio, exemple: "SELECT columna [,columna] ...
 ![[Pasted image 20261130121444.png]]
 
 
+CLAU FORANA: REFERENCES (CASCADE| SET NULL| NO ACTION) --> 
